@@ -1,0 +1,9 @@
+build/
+build-*/
+*.user
+*.user.*
+.qtcreator/
+.vscode/
+.idea/
+compile_commands.json
+.cache/
