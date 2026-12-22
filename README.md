@@ -1,8 +1,12 @@
 # PasswordZ
 
+[![License: MIT](https://img.shields.io/github/license/alexandernoahsky/PasswordZ)](LICENSE) ![C++17](https://img.shields.io/badge/C%2B%2B17-00599C?logo=cplusplus&logoColor=white) ![Qt 6](https://img.shields.io/badge/Qt_6-41CD52?logo=qt&logoColor=white)
+
 A fast, cross-platform desktop password generator built with C++17 and Qt 6.
 
 PasswordZ creates strong random passwords using your operating system's cryptographically secure random number generator. It shows you how strong each password is, and it keeps passwords out of your clipboard history.
+
+<p align="center"><img src="docs/images/passwordz.png" alt="PasswordZ showing a generated password, its strength and the options" width="490"></p>
 
 ## Features
 
